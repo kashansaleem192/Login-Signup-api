@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #000 40%, #fff 40%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left Panel */
+.left-panel {
+  flex: 1;
+  color: white;
+  padding: 100px;
+}
+
+.left-panel h1 {
+  font-size: 60px;
+  text-transform: uppercase;
+}
+
+.left-panel pre {
+  font-size: 25px;
+  padding: 10px 0;
+}
+
+/* Right Panel */
+.right-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+form {
+  background-color: rgba(255,255,255,0.9);
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  width: 400px;
+}
+
+form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #111177;
+}
+
+input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: none;
+  border-bottom: 2px solid black;
+  font-size: 16px;
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 20px;
+}
+
+input.username {
+  background-image: url('https://icon-library.com/images/username-icon-png/username-icon-png-20.jpg');
+}
+
+input.email {
+  background-image: url('https://th.bing.com/th/id/R.a3cdac2df0ab4aead10202a562c039a8?rik=g5%2frvpYC6US7QA&pid=ImgRaw&r=0');
+}
+
+input.password {
+  background-image: url('https://th.bing.com/th/id/OIP.4OQdU9E_h9YEfUy4cOv7gQHaHa?rs=1&pid=ImgDetMain');
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #111177;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #000099;
+}
+
+span {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+}
+
+a {
+  color: #111177;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
